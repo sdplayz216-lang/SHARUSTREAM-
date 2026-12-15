@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101010">
+  <meta name="description" content="SHARUSTREAM - Live TV, Sports and Entertainment">
+
+  <title>SHARUSTREAM | Live Streaming</title>
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/hls.js@latest"></script>
+</head>
+
+<body>
+
+<header class="header">
+  <a href="index.html" class="logo">SHARU<span>STREAM</span></a>
+  <button id="themeBtn" class="theme-btn">☀</button>
+</header>
+
+<main>
+
+<section class="hero">
+  <p class="tag">WELCOME TO SHARUSTREAM</p>
+  <h1>YOUR WORLD.<br>YOUR ENTERTAINMENT.</h1>
+  <p>Live TV | Sports | Movies | Entertainment</p>
+  <button class="primary-btn"
+    onclick="document.getElementById('channels').scrollIntoView()">
+    EXPLORE NOW →
+  </button>
+</section>
+
+<section class="section">
+  <h2>Categories</h2>
+  <div class="categories">
+    <button class="category active" data-category="All">All</button>
+    <button class="category" data-category="News">News</button>
+    <button class="category" data-category="Sports">Sports</button>
+    <button class="category" data-category="Entertainment">Entertainment</button>
+    <button class="category" data-category="Music">Music</button>
+  </div>
+</section>
+
+<section class="section" id="channels">
+  <h2>LIVE CHANNELS <span>● LIVE</span></h2>
+  <input id="searchInput" type="search"
+    placeholder="Search channels..." class="search">
+  <div id="channelGrid" class="channel-grid"></div>
+</section>
+
+<section class="player-section" id="playerSection">
+  <h2 id="playerTitle">SHARUSTREAM PLAYER</h2>
+  <video id="videoPlayer" controls playsinline
+    class="video-player"></video>
+  <p id="playerMessage">Select an authorized channel.</p>
+</section>
+
+<section class="section">
+  <h2>ABOUT SHARUSTREAM</h2>
+  <p>Your entertainment destination.</p>
+</section>
+
+</main>
+
+<footer>
+  <h2>SHARUSTREAM</h2>
+  <p>© 2026 SHARUSTREAM</p>
+  <p>All Rights Reserved.</p>
+</footer>
+
+<script src="js/channels.js"></script>
+<script src="js/telegram.js"></script>
+<script src="js/app.js"></script>
+
+</body>
+</html>
